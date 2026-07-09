@@ -18,7 +18,7 @@ export default function AboutPage() {
     <div className="max-w-4xl mx-auto px-4 py-16">
       <h1 className="text-4xl font-bold mb-4 text-[var(--primary)]">About Me</h1>
       <p className="text-gray-500 text-lg mb-10">
-        I&apos;m Alex — a self-taught developer passionate about building things for the web and mobile. I believe in learning by doing and sharing knowledge along the way.
+        I&apos;m Isheja — a self-taught developer passionate about building things for the web and mobile. I believe in learning by doing and sharing knowledge along the way.
       </p>
 
       {/* Timeline */}

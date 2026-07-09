@@ -9,6 +9,7 @@ const links = [
   { href: "/about", label: "About" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
+  { href: "/get-all-stories", label: "Stories" },
 ];
 
 export default function Navbar() {
