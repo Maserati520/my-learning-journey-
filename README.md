@@ -75,23 +75,23 @@ my-learning-journey/
 
 ## Pages
 
-| Route | Page |
-|---|---|
-| `/` | Home |
-| `/about` | About Me |
-| `/contact` | Contact |
-| `/blog` | Blog Landing |
+| Route            | Page          |
+| ---------------- | ------------- |
+| `/`              | Home          |
+| `/about`         | About Me      |
+| `/contact`       | Contact       |
+| `/blog`          | Blog Landing  |
 | `/blog/frontend` | Frontend Blog |
-| `/blog/backend` | Backend Blog |
-| `/blog/mobile` | Mobile Blog |
+| `/blog/backend`  | Backend Blog  |
+| `/blog/mobile`   | Mobile Blog   |
 
 ## Color Theme
 
-| Variable | Value | Usage |
-|---|---|---|
-| `--primary` | `#6366f1` (Indigo) | Headings, links, buttons |
-| `--secondary` | `#f59e0b` (Amber) | Tags, accents, highlights |
+| Variable      | Value              | Usage                     |
+| ------------- | ------------------ | ------------------------- |
+| `--primary`   | `#6366f1` (Indigo) | Headings, links, buttons  |
+| `--secondary` | `#f59e0b` (Amber)  | Tags, accents, highlights |
 
 ## Live Demo
 
-[View on Vercel](https://your-deployment-url.vercel.app)
+[View on Vercel](https://my-learning-journey-iota.vercel.app/)
